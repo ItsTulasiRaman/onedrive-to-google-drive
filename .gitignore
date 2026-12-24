@@ -1,0 +1,10 @@
+*.part
+*.log
+*.json
+*.jsonl
+*.conf
+.env*
+*.zip
+*.pem
+*.key
+job-*/
